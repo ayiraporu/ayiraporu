@@ -8,6 +8,10 @@ Videolarda gösterdiğim hazır metinler ve dosyalar burada duruyor.
 
 **[YouTube kanalım: Ayı Raporu](https://www.youtube.com/@AyiRaporu)**
 
+### Hazır metinler
+
+- **[İkinci Beyin](https://github.com/ayiraporu/ikinci-beyin)**: yapay zekanın açıp okuduğu, sizi anlatan notlar. Tek metinle kuruluyor.
+
 ### Buradaki bir metni nasıl kullanırım?
 
 1. Videonun açıklamasındaki linke tıklayın.
